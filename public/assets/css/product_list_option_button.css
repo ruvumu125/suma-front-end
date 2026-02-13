@@ -1,0 +1,44 @@
+.edit-delete-action-product{
+    display: flex;
+    align-items: center;
+    -webkit-box-align: center;
+    -webkit-justify-content: center;
+}
+.edit-delete-action-product a{
+    border: 1px solid #E6EAED;
+    background-color: #ffffff;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    -webkit-box-align: center;
+    -webkit-justify-content: center;
+
+    color: #212B36;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: normal;
+    padding: .5rem !important;
+    margin-right: .5rem !important;
+}
+
+.edit-delete-action-product a:hover {
+    background-color: #E6EAED;
+    color: #212B36 !important;
+}
+
+.edit-delete-action-product a .feather-eye{
+    width: 14px;
+    height: 14px;
+}
+.edit-delete-action-product a .feather-edit{
+    width: 14px;
+    height: 14px;
+}
+.edit-delete-action-product a .feather-trash-2{
+    width: 14px;
+    height: 14px;
+}
+.product-variant-select{
+  margin-top: 8px;
+}
+
